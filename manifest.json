@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "dpsk.display-sleep",
+  "name": "Display Sleep",
+  "version": "0.2.0",
+  "author": "dpsk",
+  "license": "MIT",
+  "description": "While Stay Awake is on, turns displays off after inactivity without locking or suspending; keyboard or mouse input wakes them.",
+  "kinds": ["service"],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}
